@@ -1,9 +1,9 @@
 # aidog-skills — official recommended skills
 
-**PRIVATE repository.** This is the single source of truth for the skills the
-product officially recommends; it stays private until the owner rules
-otherwise, exactly like the product repository it feeds. Do not export,
-mirror, or open it without an explicit, case-by-case decision from the owner.
+**Public repository.** This is the single source of truth for the skills the
+product officially recommends, published like the product repository it feeds
+(`AiDog-im/AiDog`). Nothing lands here without walking the two gates below —
+they are what make the catalog trustworthy, not a closed door.
 
 ```
 aidog-skills/
@@ -86,3 +86,15 @@ sync procedure).
   execution** (no marketplace, no community MCP, no auto-run), **trusted
   source is read-only**, and **credentials are never echoed** anywhere —
   not in a skill, not in a log, not in a catalog entry.
+
+## License
+
+Original content in this repository is released under the **MIT License**
+(see [`LICENSE`](LICENSE)) — the same terms as the product repository, so a
+redistributor only has to draw one line.
+
+Third-party components keep their own licences and are listed with origin,
+license text location and modification notes in [`THIRD_PARTY.md`](THIRD_PARTY.md).
+At the time of writing that list holds exactly one entry:
+`skills/dev/webapp-testing/`, **Apache License 2.0**, whose full text ships
+inside the skill directory. Nothing else here is third-party.
