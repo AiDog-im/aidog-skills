@@ -5,6 +5,14 @@ vendored here. Anything without a clean, checkable license is skipped, not
 paraphrased — this list is the complete set of third-party content in the
 repository.
 
+**License scope.** The repository `LICENSE` is the plain MIT text and covers
+the ORIGINAL content of this repository only. Third-party components
+vendored into it retain their own licenses, recorded with their origin in
+this file (currently one entry: `skills/dev/webapp-testing/`, Apache License
+2.0, full text shipped in that directory). The scope note used to sit
+appended to `LICENSE`, which kept GitHub from detecting the MIT text at all
+(license metadata read `NOASSERTION`); it lives here now, where it belongs.
+
 | Skill | Directory | Upstream | License | Accessed | Modifications |
 |---|---|---|---|---|---|
 | `webapp-testing` | `skills/dev/webapp-testing/` | `github.com/anthropics/skills` (`skills/webapp-testing/`) | **Apache License 2.0** — full text in `skills/dev/webapp-testing/LICENSE.txt`, shipped with the skill as `license: Complete terms in LICENSE.txt` | 2026-10-26 | see below |

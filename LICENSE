@@ -19,11 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-Scope: this license covers the ORIGINAL content of this repository only.
-Third-party components vendored into it retain their own licenses, which are
-recorded with their origin in THIRD_PARTY.md (currently one entry:
-skills/dev/webapp-testing/, Apache License 2.0, full text shipped in that
-directory).
